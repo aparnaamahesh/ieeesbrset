@@ -43,6 +43,7 @@ export const pastEvents = {
         { name: "AMONG US", date: "2024-10-26", image: "/Events/AmongUs.jpeg" },
         { name: "Elev8", date: "2024-08-11", image: "/Events/Elev8.jpeg" },
         { name: "Minute to Win It", date: "2024-10-03", image: "/Events/Min2Win.jpeg" },
+        { name: "Python: Powering DS, ML & GenAI", date: "2026-09-04", image: "/Events/Python_powering_DS_ML&GENAI.jpg" },
     ],
     "Signal Processing Society (SPS)": [
         { name: "Immersive Signals: AR/VR", date: "2024-08-24", image: "https://images.unsplash.com/photo-1593508512255-86ab42a8e620?ixlib=rb-4.0.3&auto=format&fit=crop&w=1178&q=80" },
